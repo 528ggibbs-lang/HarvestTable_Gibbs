@@ -22,37 +22,36 @@
 <body>
     <div class="container-fluid m-0 p-0">
         <header class="site-header sticky-top">
-    <nav class="navbar navbar-expand-md py-2" aria-label="Main">
-        <div class="container-fluid px-3 px-md-4">
+            <nav class="navbar navbar-expand-md py-2" aria-label="Main">
+                <div class="container-fluid px-3 px-md-4">
 
-            <a class="navbar-brand d-flex align-items-center gap-3 m-0" href="#top"
-               aria-label="Harvest Table, Marlboro, New Jersey">
-                <img src="imgs/harvest-logo.png" alt="" width="78" height="78">
-                <span class="lh-sm">
-                    <strong class="d-block fs-5 fw-medium">Harvest Table</strong>
-                    <small>Marlboro,&nbsp; New Jersey</small>
-                </span>
-            </a>
+                    <a class="navbar-brand d-flex align-items-center gap-3 m-0" href="#top"
+                        aria-label="Harvest Table, Marlboro, New Jersey">
+                        <img src="imgs/harvest-logo.png" alt="" width="78" height="78">
+                        <span class="lh-sm">
+                            <strong class="d-block fs-5 fw-medium">Harvest Table</strong>
+                            <small>Marlboro,&nbsp; New Jersey</small>
+                        </span>
+                    </a>
 
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse" data-bs-target="#site-nav"
-                    aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-nav"
+                        aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
 
-            <div class="collapse navbar-collapse" id="site-nav">
-                <ul class="navbar-nav ms-md-4 gap-md-4">
-                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#tickets">Tickets</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#food-banks">Food Banks</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#locations">Locations</a></li>
-                </ul>
-            </div>
+                    <div class="collapse navbar-collapse" id="site-nav">
+                        <ul class="navbar-nav ms-md-4 gap-md-4">
+                            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#schedule">Schedule</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#tickets">Tickets</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#food-banks">Food Banks</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#locations">Locations</a></li>
+                        </ul>
+                    </div>
 
-        </div>
-    </nav>
-</header>
+                </div>
+            </nav>
+        </header>
 
         <main>
             <div class="hero">
@@ -130,12 +129,12 @@
                     </div>
                 </div>
             </div>
-            <div class="info-page" id="schedule">
+            <div class="info-page">
                 <div class="info-card">
                     <p class="presenter">Marlboro Neighbors Helping Neighbors Presents</p>
                     <h1>Harvest <span class="accent">Table</span></h1>
                     <div class="row">
-                        <section class="ticket-card timeline-card col-12 col-lg-4">
+                        <section class="ticket-card timeline-card col-12 col-lg-4" id="schedule">
                             <h2 id="timeline-title">Time<span>line</span></h2>
                             <ol class="timeline">
                                 <li><span class="what">Activities &amp; Crafts</span><span class="when">3:00 Pm</span>
@@ -201,16 +200,67 @@
                     </div>
 
                 </div>
-                <div class="info-page" id="locations">
-                    <div class="locations-card">
+            </div>
+            <div class="locations-page" id="locations">
+                <div class="locations-card">
+                    <div class="row">
+                        <section class="details col-12 col-lg-8">
+                            <div class="detail">
+                                <img src="imgs/locaPin.png">
+                                <span>
+                                    <span class="main">Marlboro Recreation Center</span>
+                                    <span class="sub">1996 Recreation Way</span>
+                                </span>
+                            </div>
+                            <div class="detail">
+                                <img src="imgs/Check.png">
+                                <span>
+                                    <span class="main">Free Parking</span>
+                                </span>
+                            </div>
+                            <div class="detail">
+                                <img src="imgs/Check.png">
+                                <span>
+                                    <span class="main">Accessible Entrance</span>
+                                </span>
+                            </div>
+                            <div class="directions">
+                                <a class="btnn" target="_blank" href="https://maps.app.goo.gl/dr4fKXXyKWsLzMUcA">Get
+                                    Directions</a>
+                            </div>
+                        </section>
+                        <section class="col-12 col-lg-4">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3041.6719190542167!2d-74.26751968787096!3d40.32743827133455!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c3d257e1c6646b%3A0x3bace573a85b50b6!2s1996%20Recreation%20Way%2C%20Marlboro%20Township%2C%20NJ%2007746!5e0!3m2!1sen!2sus!4v1796096902329!5m2!1sen!2sus"
+                                width="100%" height="80%" allowfullscreen="" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </section>
 
                     </div>
+
                 </div>
+                <div class="questions mt-5">
+                    <h2 class="qTitle">Questions?</h1>
+                        <div>
+                            <img src="imgs/call.png">
+                            <span>
+                                <span class="main">(732) 550-0148</span>
+                            </span>
+                        </div>
+                        <div>
+                            <img src="imgs/mail.png">
+                            <span>
+                                <span class="main">harvesttable@example.org</span>
+                            </span>
+                        </div>
+                        <hr class="border border-3 border-black">
+                        <h2 class="qEnd">Hosted By Marlboro Neighbors Helping Neighbors</h2>
+                </div>
+            </div>
+
         </main>
+
     </div>
-    <footer>
-        <!-- place footer here -->
-    </footer>
 
     <!-- Bootstrap JavaScript Bundle (includes Popper) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
