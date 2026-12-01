@@ -22,13 +22,15 @@
 <body>
     <div class="container-fluid m-0 p-0">
         <header class="site-header">
-            <a class="brand" href="#top" aria-label="Harvest Table, Marlboro, New Jersey">
-                <img src="imgs/harvest-logo.png">
-                <span>
-                    <strong>Harvest table</strong>
-                    <span>Marlboro,&nbsp; New Jersey</span>
-                </span>
-            </a>
+            <div class="row">
+                <a class="brand col-sm-12" href="#top" aria-label="Harvest Table, Marlboro, New Jersey">
+                    <img src="imgs/harvest-logo.png">
+                    <span>
+                        <strong>Harvest table</strong>
+                        <span>Marlboro,&nbsp; New Jersey</span>
+                    </span>
+                </a>
+            </div>
 
             <nav class="site-nav" aria-label="Main">
                 <a href="#menu">Menu</a>
@@ -65,13 +67,13 @@
                     <a class="btnn" href="#tickets">Get Tickets</a>
                 </div>
             </div>
-            <div class="menu-page">
+            <div class="menu-page" id="menu">
                 <div class="menu-card">
                     <p class="presenter">Marlboro Neighbors Helping Neighbors Presents</p>
                     <h1>Harvest <span class="accent">Table</span></h1>
 
                     <div class="row">
-                        <section class="course mains col-4">
+                        <section class="course mains col-lg-4 col-sm-12">
                             <p class="label">MAINS</p>
                             <h2 id="mains-title">From The <span class="accent">Oven</span></h2>
                             <ul>
@@ -81,7 +83,7 @@
                             </ul>
                         </section>
 
-                        <section class="course sides col-3">
+                        <section class="course sides col-lg-3 col-sm-12">
                             <p class="label">SIDES</p>
                             <h2 id="sides-title">Family <span class="accent">Favorites</span></h2>
                             <ul>
@@ -94,7 +96,7 @@
                             </ul>
                         </section>
 
-                        <section class="course desserts col-3">
+                        <section class="course desserts col-lg-3 col-sm-6">
                             <p class="label">DESSERTS</p>
                             <h2 id="desserts-title">Save <span class="accent">Room</span></h2>
                             <ul>
@@ -103,7 +105,7 @@
                             </ul>
                         </section>
 
-                        <section class="course drinks col-2">
+                        <section class="course drinks col-lg-2 col-sm-6">
                             <p class="label">DRINKS</p>
                             <h2 id="drinks-title">Raise a <span class="accent">Glass</span></h2>
                             <ul>
@@ -115,6 +117,77 @@
                     </div>
                 </div>
             </div>
+            <div class="info-page" id="schedule">
+                <div class="info-card">
+                    <p class="presenter">Marlboro Neighbors Helping Neighbors Presents</p>
+                    <h1>Harvest <span class="accent">Table</span></h1>
+                    <div class="row">
+                        <section class="ticket-card timeline-card col-12 col-lg-4">
+                            <h2 id="timeline-title">Time<span>line</span></h2>
+                            <ol class="timeline">
+                                <li><span class="what">Activities &amp; Crafts</span><span class="when">3:00 Pm</span>
+                                </li>
+                                <li><span class="what">Dinner is served</span><span class="when">4:30 Pm</span></li>
+                                <li><span class="what">Pie Contest</span><span class="when">6:00 Pm</span></li>
+                                <li><span class="what">Raffle &amp; Thank you</span><span class="when">6:45 Pm</span>
+                                </li>
+                            </ol>
+                        </section>
+
+                        <section class="card h-100 text-center ticket-card price-card col-12 col-lg-4"
+                            aria-labelledby="price-title">
+                            <h2 id="price-title">Price</h2>
+
+                            <div class="row g-3 mt-3">
+                                <div class="col-6">
+                                    <div class="tier border border-2 rounded-5 py-2 px-1 h-100">
+                                        <span class="who d-block">Adults</span>
+                                        <span class="amt d-block">$15</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="tier border border-2 rounded-5 py-2 px-1 h-100">
+                                        <span class="who d-block">Kids</span>
+                                        <span class="amt d-block">$8</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="tier border border-2 rounded-5 py-2 px-1 h-100">
+                                        <span class="who d-block">little ones</span>
+                                        <span class="amt d-block">Free</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="tier hot border border-2 rounded-5 py-2 px-1 h-100">
+                                        <span class="who d-block">Family (4)</span>
+                                        <span class="amt d-block">$40</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="saver border border-2 rounded-5 mt-3 px-2 py-2">
+                                <span class="top d-block">Bring 3 canned goods</span>
+                                <span class="big d-block">Save $2!</span>
+                                <span class="bottom d-block">on each ticket!</span>
+                            </div>
+                        </section>
+
+                        <section class="card h-100 ticket-card donate-card col-12 col-lg-4"
+                            aria-labelledby="donate-title">
+                            <h2 id="donate-title">Donate</h2>
+                            <p class="pitch">100% of proceeds goes back into feeding our neighbors.</p>
+                            <p class="fine">Harvest Hands Food Bank of Monmouth receives every dollar raised</p>
+                            <hr>
+                            <div class="amounts" role="group" aria-label="Donation amount">
+                                <button type="button" aria-pressed="false">$10 = 20 meals</button>
+                                <button type="button" aria-pressed="false">$25 = 50 meals</button>
+                                <button type="button" aria-pressed="false">$50 = 100 meals</button>
+                            </div>
+                            <div><a class="donate-btn" href="#">Donate Now</a></div>
+                        </section>
+                    </div>
+
+                </div>
         </main>
     </div>
     <footer>

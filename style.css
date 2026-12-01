@@ -16,6 +16,7 @@
 
 .site-header {
     position: sticky;
+    top: 0;
     z-index: 10;
     background: var(--cream);
     display: flex;
@@ -24,6 +25,7 @@
     flex-wrap: wrap;
     padding: .5rem 1.5rem;
     min-height: 88px;
+    border-bottom: 2px solid var(--deep);
 }
 
 .brand {
@@ -87,6 +89,22 @@
     isolation: isolate;
 }
 
+.ticket-card {
+    border-radius: 40px;
+    padding: 2.2rem 1.4rem 2rem;
+    min-height: 560px;
+    border: 2px solid var(--brown) !important;
+}
+
+.ticket-card h2 {
+    font-family: var(--display);
+    font-weight: 400;
+    font-size: clamp(2.4rem, 4.5vw, 3.4rem);
+    line-height: 1.1;
+    text-align: center;
+    margin: 0 0 1.6rem;
+}
+
 .hero-card {
     background: var(--cream);
     border-radius: 40px;
@@ -94,7 +112,9 @@
     width: min(100%, 890px);
 }
 
-.menu-page {
+
+
+.info-page {
     background: var(--cream);
     background-repeat: no-repeat;
     background-size: cover;
@@ -108,7 +128,7 @@
     isolation: isolate;
 }
 
-.menu-card {
+.info-card {
     background: var(--light);
     border-radius: 40px;
     width: min(100%, 1500px);
@@ -116,12 +136,13 @@
     padding: 2rem 1.9rem 2.5rem;
 }
 
+
 .details {
     display: flex;
     flex-wrap: wrap;
     gap: 1.8rem 2.5rem;
     margin: 0 0 3rem;
-    padding: 0;
+    padding: 3rem 0 3rem 0;
     list-style: none;
 }
 
@@ -195,6 +216,29 @@ h1,
 section.info h2 {
     font-family: var(--display);
     font-weight: 400;
+}
+
+/* menu shite */
+.menu-page {
+    background: var(--cream);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    align-items: center;
+    padding: 4rem 1.5rem 4rem clamp(1.5rem, 7.5vw, 6.5rem);
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.menu-card {
+    background: var(--light);
+    border-radius: 40px;
+    width: min(100%, 1500px);
+    margin: 0 auto;
+    padding: 2rem 1.9rem 2.5rem;
 }
 
 .course {
@@ -302,4 +346,225 @@ section.info h2 {
 
 .drinks h2 .accent {
     color: var(--orange);
+}
+
+/* timeline shite */
+.timeline-card {
+    background: var(--cream);
+    border: 2px solid var(--brown);
+}
+
+.timeline {
+    list-style: none;
+    margin: 2.4rem 0 0 .6rem;
+    padding: 0;
+    position: relative;
+
+}
+
+.timeline-card h2 {
+    color: var(--brown);
+}
+
+.timeline-card h2 span {
+    color: var(--red);
+}
+
+.timeline .what {
+    display: block;
+    font-family: var(--display);
+    font-size: .95rem;
+    line-height: 1.3;
+    color: var(--deep);
+    border-bottom: 2px solid #8c7a63;
+    padding-bottom: .1rem;
+}
+
+.timeline .when {
+    display: block;
+    font-family: var(--display);
+    font-size: .95rem;
+    color: var(--deep);
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 14px;
+    bottom: 14px;
+    width: 3px;
+    background: #7a5a2e;
+    border-radius: 3px;
+}
+
+.timeline li {
+    position: relative;
+    padding: 0 0 2.6rem 3.2rem;
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+/* Dots */
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--dot);
+}
+
+.timeline li:nth-child(1) {
+    --dot: #f26b5a;
+}
+
+.timeline li:nth-child(2) {
+    --dot: #deac6a;
+}
+
+.timeline li:nth-child(3) {
+    --dot: #86683c;
+}
+
+.timeline li:nth-child(4) {
+    --dot: #f26b5a;
+}
+
+/* price card shite */
+.price-card {
+    --bs-card-bg: var(--red) !important;
+    --bs-card-border-radius: 40px !important;
+    min-height: 560px;
+    border: 2px solid var(--brown);
+}
+
+.price-card h2 {
+    font-family: var(--display);
+    color: var(--cream);
+}
+
+.tier {
+    --bs-border-color: var(--brown);
+    background: var(--cream);
+}
+
+.tier.hot {
+    background: var(--orange);
+}
+
+.tier .who {
+    font-family: var(--display);
+    font-size: 1.05rem;
+    color: var(--red);
+}
+
+.tier .amt {
+    font-family: var(--display);
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    line-height: 1.15;
+    color: var(--brown);
+}
+
+.saver {
+    --bs-border-color: var(--brown);
+    background: #7a5a1a;
+    color: var(--cream);
+}
+
+.saver .top,
+.saver .bottom {
+    font-family: var(--display);
+    font-size: 1rem;
+}
+
+.saver .big {
+    font-family: var(--display);
+    font-size: clamp(2.4rem, 4.4vw, 3.4rem);
+    line-height: 1.1;
+    color: var(--brown);
+}
+
+/* donate shiish */
+.donate-card {
+    --bs-card-bg: var(--umber) !important;
+    border-radius: 40px !important;
+    border: 2px solid var(--brown);
+    color: var(--cream);
+    text-align: center;
+}
+
+.donate-card h2 {
+    color: var(--orange);
+    margin-bottom: .6rem;
+}
+
+.donate-card .pitch {
+    font-family: var(--display);
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin: 0 0 .9rem;
+}
+
+.donate-card .fine {
+    font-family: var(--display);
+    font-size: .78rem;
+    line-height: 1.3;
+    margin: 0 0 1rem;
+}
+
+.donate-card hr {
+    border: 0;
+    border-top: 2px solid rgba(40, 18, 10, .6);
+    opacity: 1;
+    margin: 0 0 1.2rem;
+}
+
+.amounts {
+    display: grid;
+    gap: .8rem;
+    margin-bottom: 1.8rem;
+}
+
+.amounts button {
+    font: 500 1.05rem var(--body);
+    color: #111;
+    background: var(--cream);
+    border: 3px solid rgba(40, 18, 10, .35);
+    border-radius: 999px;
+    padding: .9rem 1rem;
+    cursor: pointer;
+    transition: background .15s, border-color .15s;
+}
+
+.amounts button:hover {
+    border-color: var(--cream);
+}
+
+.amounts button[aria-pressed="true"] {
+    background: var(--orange);
+    border-color: var(--cream);
+    font-weight: 600;
+}
+
+.donate-btn {
+    display: inline-block;
+    background: var(--red);
+    color: #fff;
+    text-decoration: none;
+    font: 700 1.3rem/1 Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    padding: 1.1rem 2.8rem;
+    border-radius: 999px;
+    transition: background .15s, transform .15s;
+}
+
+.donate-btn:hover {
+    background: #8e1707;
+    transform: translateY(-2px);
+    color: #fff;
 }
